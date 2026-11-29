@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/hariom318sin/Leetcode_problem/tree/master/0021-merge-two-sorted-lists) |
 | [0231-power-of-two](https://github.com/hariom318sin/Leetcode_problem/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/hariom318sin/Leetcode_problem/tree/master/0342-power-of-four) |
 ## Binary Search
 |  |
 | ------- |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/hariom318sin/Leetcode_problem/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/hariom318sin/Leetcode_problem/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/hariom318sin/Leetcode_problem/tree/master/0342-power-of-four) |
 | [2235-add-two-integers](https://github.com/hariom318sin/Leetcode_problem/tree/master/2235-add-two-integers) |
 ## Dynamic Programming
 |  |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/hariom318sin/Leetcode_problem/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/hariom318sin/Leetcode_problem/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/hariom318sin/Leetcode_problem/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/hariom318sin/Leetcode_problem/tree/master/0342-power-of-four) |
 ## Sorting
 |  |
 | ------- |
