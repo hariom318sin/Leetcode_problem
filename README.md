@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/hariom318sin/Leetcode_problem/tree/master/0905-sort-array-by-parity) |
 | [1470-shuffle-the-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/1470-shuffle-the-array) |
 | [1672-richest-customer-wealth](https://github.com/hariom318sin/Leetcode_problem/tree/master/1672-richest-customer-wealth) |
+| [1991-find-the-middle-index-in-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/1991-find-the-middle-index-in-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/hariom318sin/Leetcode_problem/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/hariom318sin/Leetcode_problem/tree/master/0724-find-pivot-index) |
+| [1991-find-the-middle-index-in-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/1991-find-the-middle-index-in-array) |
 ## Tree
 |  |
 | ------- |
