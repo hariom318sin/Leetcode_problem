@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/hariom318sin/Leetcode_problem/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/hariom318sin/Leetcode_problem/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/hariom318sin/Leetcode_problem/tree/master/0219-contains-duplicate-ii) |
 | [0260-single-number-iii](https://github.com/hariom318sin/Leetcode_problem/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/hariom318sin/Leetcode_problem/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/hariom318sin/Leetcode_problem/tree/master/0283-move-zeroes) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/hariom318sin/Leetcode_problem/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/hariom318sin/Leetcode_problem/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/hariom318sin/Leetcode_problem/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/hariom318sin/Leetcode_problem/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/hariom318sin/Leetcode_problem/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/hariom318sin/Leetcode_problem/tree/master/0496-next-greater-element-i) |
@@ -203,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3005-count-elements-with-maximum-frequency](https://github.com/hariom318sin/Leetcode_problem/tree/master/3005-count-elements-with-maximum-frequency) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/hariom318sin/Leetcode_problem/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
