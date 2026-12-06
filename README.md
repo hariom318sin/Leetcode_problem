@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/hariom318sin/Leetcode_problem/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/hariom318sin/Leetcode_problem/tree/master/0303-range-sum-query-immutable) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/hariom318sin/Leetcode_problem/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/hariom318sin/Leetcode_problem/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/hariom318sin/Leetcode_problem/tree/master/0724-find-pivot-index) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/hariom318sin/Leetcode_problem/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/hariom318sin/Leetcode_problem/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/hariom318sin/Leetcode_problem/tree/master/0496-next-greater-element-i) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/hariom318sin/Leetcode_problem/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
