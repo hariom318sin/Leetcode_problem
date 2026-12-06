@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/hariom318sin/Leetcode_problem/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/hariom318sin/Leetcode_problem/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/hariom318sin/Leetcode_problem/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/hariom318sin/Leetcode_problem/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/hariom318sin/Leetcode_problem/tree/master/0867-transpose-matrix) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/hariom318sin/Leetcode_problem/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/hariom318sin/Leetcode_problem/tree/master/0645-set-mismatch) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/hariom318sin/Leetcode_problem/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
 |  |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/hariom318sin/Leetcode_problem/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/hariom318sin/Leetcode_problem/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/hariom318sin/Leetcode_problem/tree/master/0342-power-of-four) |
+| [0645-set-mismatch](https://github.com/hariom318sin/Leetcode_problem/tree/master/0645-set-mismatch) |
 ## Sorting
 |  |
 | ------- |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/hariom318sin/Leetcode_problem/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/hariom318sin/Leetcode_problem/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/hariom318sin/Leetcode_problem/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0645-set-mismatch](https://github.com/hariom318sin/Leetcode_problem/tree/master/0645-set-mismatch) |
 | [0905-sort-array-by-parity](https://github.com/hariom318sin/Leetcode_problem/tree/master/0905-sort-array-by-parity) |
 ## Prefix Sum
 |  |
